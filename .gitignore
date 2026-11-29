@@ -36,3 +36,6 @@ dist-ssr
 backend-temp/
 SOLUCION_CORS_BACKEND.md
 
+# Datos exportados (contienen datos personales): nunca al repo
+*.json.gz
+migracion/
