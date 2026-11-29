@@ -81,7 +81,7 @@ function Catalogo() {
             type="search"
             inputMode="search"
             enterKeyHint="search"
-            placeholder="Buscá por nombre, materia o código (ej: matemática 1, W102)"
+            placeholder="Buscá por nombre o código"
             aria-label="Buscar libros"
             className="h-13 w-full rounded-2xl bg-white pl-12 pr-12 text-base text-slate-900 shadow-lg outline-none placeholder:text-slate-400 focus:ring-4 focus:ring-white/40"
           />
